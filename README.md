@@ -15,6 +15,7 @@
 ![MySQL](https://img.shields.io/badge/mysql-%2300000f.svg?style=for-the-badge&logo=mysql&logoColor=white) 
 ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) 
 ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) 
+![RESTAPI](https://img.shields.io/badge/RESTAPI-%2300cc96.svg?style=for-the-badge&logo=plotly&logoColor=white) 
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) 
 ![Tableau](https://img.shields.io/badge/Tableau-%23FF6F61.svg?style=for-the-badge&logo=Tableau&logoColor=white) 
 ![Power BI](https://img.shields.io/badge/Power%20BI-%230078D4.svg?style=for-the-badge&logo=Power%20BI&logoColor=white) 
